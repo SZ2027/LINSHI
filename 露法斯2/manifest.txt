@@ -1,0 +1,32 @@
+# Lufas Pack 02 Plain-Text Manifest (No-Shell Fetch Edition)
+# Base raw URL: https://raw.githubusercontent.com/<YOUR_USER>/<TEMP_REPO>/main/
+# Pack 02 (Ep 069-139, L182-L310, 129 anchors) is pre-extracted (129/129 exact hits, 0 warnings, 0 Level-7 anchors).
+# Includes 01_pack01_handoff.md (merged 4-model Pack 01 handoff) + latest Ninth Edition rules (DESI 2024 + Planck Universe tier).
+
+REL_PATH | BYTES | LINES | SHA256_8
+00_handoff.md | 28135 | 197 | 13cc4369
+01_pack01_handoff.md | 6072 | 26 | 561145ae
+pack02/ctx_01.txt | 81999 | 826 | 78c86b83
+pack02/ctx_02.txt | 80810 | 736 | 877a53b0
+pack02/ctx_03.txt | 79726 | 750 | e8a9be55
+pack02/ctx_04.txt | 82905 | 853 | 603b99d4
+pack02/ctx_05.txt | 82636 | 762 | a5f2d757
+pack02/ctx_06.txt | 81264 | 723 | 9a5875b6
+pack02/ctx_07.txt | 81845 | 754 | 71e0fcc4
+pack02/ctx_08.txt | 34560 | 327 | 793387ab
+pack02/index_01.csv | 36400 | 44 | eb3177c0
+pack02/index_02.csv | 40914 | 44 | 181295fe
+pack02/index_03.csv | 47097 | 44 | 3606b319
+pack02/uncovered.txt | 2035 | 10 | c571bc7b
+rules/r00_toc.md | 14410 | 93 | 677fbfe7
+rules/r01_p12.md | 54488 | 442 | 0d0e0bb1
+rules/r02_p3.md | 18594 | 120 | a9aa5893
+rules/r03_p4.md | 24813 | 177 | 51ad7a22
+rules/r04_p5.md | 28888 | 190 | 15e9a144
+rules/r05_p6.md | 24925 | 132 | 7aba52b2
+rules/r06_p7.md | 14403 | 93 | c149822e
+rules/r07_mat_a.md | 52676 | 384 | fbc20414
+rules/r08a_mat_b1.md | 35752 | 266 | 82b8de39
+rules/r08b_mat_b2.md | 38763 | 268 | a534d143
+rules/r09a_manual1.md | 49269 | 300 | 9adbf7ce
+rules/r09b_manual2.md | 45455 | 152 | 1aa21b75
