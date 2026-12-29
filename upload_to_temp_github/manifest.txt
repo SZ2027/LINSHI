@@ -1,0 +1,32 @@
+# Lufas Pack 01 Plain-Text Manifest (No-Shell Fetch Edition)
+# Base raw URL: https://raw.githubusercontent.com/<YOUR_USER>/<TEMP_REPO>/main/
+# All files are UTF-8 plain text; Pack 01 (Ep 001-068, L001-L181) is already pre-extracted (181/181 exact hits, 0 warnings).
+
+REL_PATH | BYTES | LINES | SHA256_8
+00_handoff.md | 28135 | 197 | 13cc4369
+pack01/ctx_01.txt | 78386 | 801 | c990716d
+pack01/ctx_02.txt | 80561 | 887 | e924e72b
+pack01/ctx_03.txt | 76912 | 863 | 008564de
+pack01/ctx_04.txt | 80474 | 865 | 7113f011
+pack01/ctx_05.txt | 81012 | 876 | 68e158c2
+pack01/ctx_06.txt | 80602 | 872 | 68cf32c9
+pack01/ctx_07.txt | 83306 | 792 | ecbe4d11
+pack01/ctx_08.txt | 73119 | 743 | be9a37d6
+pack01/index_01.csv | 34440 | 61 | 1604b32d
+pack01/index_02.csv | 40372 | 61 | 6da1b2fe
+pack01/index_03.csv | 45322 | 62 | fdbb0719
+pack01/uncovered.txt | 2407 | 12 | 5d6264cf
+probe_25k.txt | 23199 | 225 | fe9a2652
+probe_80k.txt | 78440 | 804 | 3070436a
+rules/r00_toc.md | 14410 | 93 | 677fbfe7
+rules/r01_p12.md | 54488 | 442 | 0d0e0bb1
+rules/r02_p3.md | 18594 | 120 | a9aa5893
+rules/r03_p4.md | 24813 | 177 | 51ad7a22
+rules/r04_p5.md | 28888 | 190 | 15e9a144
+rules/r05_p6.md | 24925 | 132 | 7aba52b2
+rules/r06_p7.md | 14403 | 93 | c149822e
+rules/r07_mat_a.md | 52676 | 384 | fbc20414
+rules/r08a_mat_b1.md | 35752 | 266 | 82b8de39
+rules/r08b_mat_b2.md | 38763 | 268 | a534d143
+rules/r09a_manual1.md | 49269 | 300 | 9adbf7ce
+rules/r09b_manual2.md | 45455 | 152 | 1aa21b75
