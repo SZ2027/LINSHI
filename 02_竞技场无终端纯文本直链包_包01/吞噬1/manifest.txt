@@ -1,0 +1,46 @@
+# Swallowed Star Full Series (Part 1 + Part 2 Origin Continent) - Pack 01 Plain-Text Manifest (No-Shell Fetch Edition)
+# Base raw URL: https://raw.githubusercontent.com/<YOUR_USER>/<TEMP_REPO>/main/
+# Pack 01 (Part 1 Ep 0001-0190, T001-T198, 198 anchors) pre-extracted: 198/198 exact hits, 0 fallback warnings.
+# Context chunks: 21 files (all <= 54582 bytes) | CSV chunks: 4 files | Dragnet uncovered signals: 192.
+# Includes unified Part 1 (Pack 01-08) + Part 2 Origin Continent (Pack 09-11) roadmap in 00_handoff.md + latest Ninth Edition rules.
+
+REL_PATH | BYTES | LINES | SHA256_8
+00_handoff.md | 5684 | 42 | f71dc7ba
+pack01/ctx_01.txt | 50391 | 413 | b893ab7b
+pack01/ctx_02.txt | 38134 | 291 | 2dcbfabc
+pack01/ctx_03.txt | 53025 | 398 | 9ba38845
+pack01/ctx_04.txt | 51326 | 394 | e41e8ca9
+pack01/ctx_05.txt | 53429 | 413 | 41f86936
+pack01/ctx_06.txt | 49036 | 391 | 71893b2d
+pack01/ctx_07.txt | 54582 | 420 | 9dc9e7e7
+pack01/ctx_08.txt | 52370 | 421 | 50ee2cd3
+pack01/ctx_09.txt | 41770 | 335 | f1eb25c4
+pack01/ctx_10.txt | 47004 | 372 | f92c9fe5
+pack01/ctx_11.txt | 51565 | 414 | 4bfc8acb
+pack01/ctx_12.txt | 51759 | 417 | 2754c002
+pack01/ctx_13.txt | 48250 | 429 | 2eebc5bd
+pack01/ctx_14.txt | 50898 | 485 | 000a11b4
+pack01/ctx_15.txt | 46089 | 429 | 8a65a2e8
+pack01/ctx_16.txt | 53089 | 501 | ff3a07f7
+pack01/ctx_17.txt | 52922 | 485 | 026d6d97
+pack01/ctx_18.txt | 48723 | 439 | 119871bc
+pack01/ctx_19.txt | 48972 | 428 | 62d6faca
+pack01/ctx_20.txt | 51278 | 455 | b53e8fa7
+pack01/ctx_21.txt | 37429 | 367 | 56230b42
+pack01/index_01.csv | 41552 | 70 | 7da60a75
+pack01/index_02.csv | 41302 | 58 | 50dfa1ee
+pack01/index_03.csv | 42031 | 54 | 30426576
+pack01/index_04.csv | 13489 | 20 | c1878d70
+pack01/uncovered.txt | 51338 | 194 | e99f94ec
+rules/r00_toc.md | 14983 | 94 | 8346acde
+rules/r01_p12.md | 54488 | 442 | 0d0e0bb1
+rules/r02_p3.md | 18594 | 120 | a9aa5893
+rules/r03_p4.md | 24813 | 177 | 51ad7a22
+rules/r04_p5.md | 29457 | 190 | 5d6afc73
+rules/r05_p6.md | 33570 | 169 | 9a575ea7
+rules/r06_p7.md | 14403 | 93 | c149822e
+rules/r07_mat_a.md | 52676 | 384 | fbc20414
+rules/r08a_mat_b1.md | 35752 | 266 | 82b8de39
+rules/r08b_mat_b2.md | 38763 | 268 | a534d143
+rules/r09a_manual1.md | 49885 | 299 | 2fd19714
+rules/r09b_manual2.md | 45719 | 152 | 159bf012
